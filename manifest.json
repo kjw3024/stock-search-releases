@@ -1,6 +1,6 @@
 {
   "core": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "download": "https://github.com/kjw3024/stock-search-releases/releases/latest/download/BodongsanResearch-windows.zip",
     "notes": ""
   },
@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.1.0.zip",
-      "sha256": "44703853beeab3253b3ac1eb94d3b52f1d6ce8e9193dda5bc7afa2db11b474c8",
+      "sha256": "09164d3a2588f9df0d032304f9f95f027a451649d725a8d7a93cd547727ea592",
       "notes": "빠른 분석(Haiku) / 정밀 분석(Sonnet), 비용 기록"
     },
     "common": {
       "version": "1.0.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.0.0.zip",
-      "sha256": "4fd42ddf5fd6a0492553a5e962877f9c92e65ccf7e8db7647d58d26d612d5816",
+      "sha256": "a2d223f6c8e44d869a3749cbbbb8f755448c0d1e5219603fa1d3cd7160d7264e",
       "notes": ""
     },
     "kr_data": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.1.0.zip",
-      "sha256": "3d27a4ff01b4ba44100bf7d530a571c7a1617a58c1e1c29d8de3e561d4c16b5e",
+      "sha256": "0083377f98bd37ff1c7cc1ed6340bca559d41491a0650dd59bcead99e0b7a1ed",
       "notes": "뉴스: 종목과 직접 관련된 기사만, 기사 많은 종목도 지난 4주 채우기"
     },
     "ui": {
-      "version": "1.5.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.5.0.zip",
-      "sha256": "eea4d2a4af04fb9447508fe1d0529fc8b059624291e357747d9167721e4342c5",
-      "notes": "업데이트 적용 후 업데이트 창 자동 닫힘 + '지금 다시 시작' 버튼, X를 누르면 프로그램 완전 종료(작업 표시줄에 남지 않음)"
+      "version": "1.6.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.6.0.zip",
+      "sha256": "d18e8626683579888d1cb4a10aca051870f7d59c55ef647e7aa56b607b02f536",
+      "notes": "새 프로그램 아이콘(돋보기 + Bo) 적용: 창과 작업 표시줄 아이콘이 바뀝니다. 바탕화면 바로가기 아이콘은 새 설치 파일(본체 1.2.0)에서 바뀝니다."
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "417cbba05a22a3060dcc4c3c801bef30b427fd5012325e0c7cfe6a1fc644144f",
+      "sha256": "5e0ee22d9032b5db34af4b6791305b5e5b863adcb2bfc6131a2cb7779ee0fcae",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
