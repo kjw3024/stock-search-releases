@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.1.0.zip",
-      "sha256": "88d7323d28e58cbbeb8cddba6504c8fc6207ccb84dc8e99dd00f140a8080de5a",
+      "sha256": "a8482a19f4f199a05bc69fbf2703ac89a5e59c91eb85c1b1194086fee713ae69",
       "notes": "빠른 분석(Haiku) / 정밀 분석(Sonnet), 비용 기록"
     },
     "common": {
       "version": "1.0.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.0.0.zip",
-      "sha256": "6b733f2ffd6a2893a33574ae3e8654e7db01b1d2522734a5e57685bb8b52d770",
+      "sha256": "76df6dc1ba406f017b3a3b32f0912d88872ab0e6c4057c59195fa5b1272184f6",
       "notes": ""
     },
     "kr_data": {
       "version": "1.0.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.0.0.zip",
-      "sha256": "c0c232773ea0d7c89a0bfe8a6a4d59d92af20a6533768db7c037d688167ec0e5",
+      "sha256": "084b159dada98a0c296879b24eef0e4a90c57a1c40cfc9b0b23a8053326c5d01",
       "notes": ""
     },
     "ui": {
-      "version": "1.2.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.2.0.zip",
-      "sha256": "f4ca8088c0f3a2ec5d4a0a052f9981c5c1e03de6f96562683f955012f39d9083",
-      "notes": "수급 현황 버튼, 업데이트 있음 표시 위치 변경, 분석 1회 비용 안내"
+      "version": "1.2.1",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.2.1.zip",
+      "sha256": "5ef04347ddb76fc955d4c22e55932e108d31ad95ac712589a3b5fbb5efc59bc7",
+      "notes": "감점 내용이 잘리지 않게 근거 칸에 전체 표시, 점수 카드 왼쪽 빈칸 정리"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "09fc233046c60ad30072ac823daa5df2eec9a124a2aa25ab82331bf2f2c52751",
+      "sha256": "a216e5eeef6ab8e2a70e5da07735d1077721d1702871e6d8c60f6db6034043a5",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
