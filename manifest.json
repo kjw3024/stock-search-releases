@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.1.0.zip",
-      "sha256": "a3b3e8f2feb934ec7fb68e131970853342599bd0b5a836563f4a90e17cac698b",
+      "sha256": "0f8ceaa88b90d518e4d50eb32ebaf2d088894b9d1d3be341772544757b54dd1a",
       "notes": "빠른 분석(Haiku) / 정밀 분석(Sonnet), 비용 기록"
     },
     "common": {
       "version": "1.0.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.0.0.zip",
-      "sha256": "35d00761388cf25c1557439b52ad9d651e74de42762b44b6d45d44b79ba3b665",
+      "sha256": "99a23cb3ac8be9ecb7e5e464dbdb29dcfc4676b6173facdb6629115b3c6c4869",
       "notes": ""
     },
     "kr_data": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.1.0.zip",
-      "sha256": "c07f21920b00dce777716a49abccdd4d5e34826f2e59e0fa2f0c708866ecea83",
+      "sha256": "e9daebf338b73de2ede2fdbf1bb69a00064770f60ee18a9d10496a8ff57ed165",
       "notes": "뉴스: 종목과 직접 관련된 기사만, 기사 많은 종목도 지난 4주 채우기"
     },
     "ui": {
-      "version": "1.2.2",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.2.2.zip",
-      "sha256": "16d8284f46c55d53ba4af4e8c74e1bebccfc47983880fde0cf2ff87eee9ef633",
-      "notes": "감점 내용 전체 표시, 뉴스 첫 등장/후속 표시 정확도 개선"
+      "version": "1.3.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.3.0.zip",
+      "sha256": "000f744f818e1c083e7320331c3b9798beedee1c27f4ad8a037d50b594efef52",
+      "notes": "휴대폰 접속(같은 와이파이) 추가: 설정 › 휴대폰 접속에서 켜고 QR로 열기"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "a2f94cb2096813e92e4f3337d8928b48cfb478bea76ec632800bc598c14562ea",
+      "sha256": "5831a1222bdc6579ebe96e237cf21046165b065a791a216714b15f83cf092ba1",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
