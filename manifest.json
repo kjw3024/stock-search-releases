@@ -1,0 +1,39 @@
+{
+  "core": {
+    "version": "1.1.0",
+    "download": "https://github.com/kjw3024/stock-search-releases/releases/latest/download/BodongsanResearch-windows.zip",
+    "notes": ""
+  },
+  "modules": {
+    "ai": {
+      "version": "1.1.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.1.0.zip",
+      "sha256": "88d7323d28e58cbbeb8cddba6504c8fc6207ccb84dc8e99dd00f140a8080de5a",
+      "notes": "빠른 분석(Haiku) / 정밀 분석(Sonnet), 비용 기록"
+    },
+    "common": {
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.0.0.zip",
+      "sha256": "6b733f2ffd6a2893a33574ae3e8654e7db01b1d2522734a5e57685bb8b52d770",
+      "notes": ""
+    },
+    "kr_data": {
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.0.0.zip",
+      "sha256": "c0c232773ea0d7c89a0bfe8a6a4d59d92af20a6533768db7c037d688167ec0e5",
+      "notes": ""
+    },
+    "ui": {
+      "version": "1.2.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.2.0.zip",
+      "sha256": "f4ca8088c0f3a2ec5d4a0a052f9981c5c1e03de6f96562683f955012f39d9083",
+      "notes": "수급 현황 버튼, 업데이트 있음 표시 위치 변경, 분석 1회 비용 안내"
+    },
+    "us_data": {
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
+      "sha256": "09fc233046c60ad30072ac823daa5df2eec9a124a2aa25ab82331bf2f2c52751",
+      "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
+    }
+  }
+}
