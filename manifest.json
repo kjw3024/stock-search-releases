@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.1.0.zip",
-      "sha256": "43431f874f668207c6b3e900444f7ebb73064abe6a4b1e2b0a73812974516312",
+      "sha256": "44703853beeab3253b3ac1eb94d3b52f1d6ce8e9193dda5bc7afa2db11b474c8",
       "notes": "빠른 분석(Haiku) / 정밀 분석(Sonnet), 비용 기록"
     },
     "common": {
       "version": "1.0.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.0.0.zip",
-      "sha256": "51c3eba0c8f04a168f08c81802d5f7e82d9956fb3d1608c48a5cad1782c43cc8",
+      "sha256": "4fd42ddf5fd6a0492553a5e962877f9c92e65ccf7e8db7647d58d26d612d5816",
       "notes": ""
     },
     "kr_data": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.1.0.zip",
-      "sha256": "19b5186b9c53de0946a141909d21f1d02c771d3c002aa1f8b3d249244363b279",
+      "sha256": "3d27a4ff01b4ba44100bf7d530a571c7a1617a58c1e1c29d8de3e561d4c16b5e",
       "notes": "뉴스: 종목과 직접 관련된 기사만, 기사 많은 종목도 지난 4주 채우기"
     },
     "ui": {
-      "version": "1.4.2",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.4.2.zip",
-      "sha256": "f33fdd4799d42a10c74699d74de3428ca5ac7a1747e6e8dcb25f43759e9a162a",
-      "notes": "휴대폰 로그인 비밀번호 칸이 숫자 키패드만 뜨던 문제 수정(영문·기호 입력 가능)"
+      "version": "1.5.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.5.0.zip",
+      "sha256": "eea4d2a4af04fb9447508fe1d0529fc8b059624291e357747d9167721e4342c5",
+      "notes": "업데이트 적용 후 업데이트 창 자동 닫힘 + '지금 다시 시작' 버튼, X를 누르면 프로그램 완전 종료(작업 표시줄에 남지 않음)"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "b0f249262de6734881b380153e6effafd8e8b284b99a076f35081f66d990e87b",
+      "sha256": "417cbba05a22a3060dcc4c3c801bef30b427fd5012325e0c7cfe6a1fc644144f",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
