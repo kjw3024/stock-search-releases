@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.1.0.zip",
-      "sha256": "09164d3a2588f9df0d032304f9f95f027a451649d725a8d7a93cd547727ea592",
+      "sha256": "846ff71aaa5f1cb149aad023d7cefc1964bbfcaa4670c6a0ec0b974099ff5c27",
       "notes": "빠른 분석(Haiku) / 정밀 분석(Sonnet), 비용 기록"
     },
     "common": {
       "version": "1.0.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.0.0.zip",
-      "sha256": "a2d223f6c8e44d869a3749cbbbb8f755448c0d1e5219603fa1d3cd7160d7264e",
+      "sha256": "71fec1c52ea7e238855c0b0ccb121392aff8c4934472fc4b746d6d413f8b4372",
       "notes": ""
     },
     "kr_data": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.1.0.zip",
-      "sha256": "0083377f98bd37ff1c7cc1ed6340bca559d41491a0650dd59bcead99e0b7a1ed",
+      "sha256": "60d0b77f2506cb0190f0d9aab2db0d656a4f4cd881b995a523ee0df12a1c1d15",
       "notes": "뉴스: 종목과 직접 관련된 기사만, 기사 많은 종목도 지난 4주 채우기"
     },
     "ui": {
-      "version": "1.6.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.6.0.zip",
-      "sha256": "d18e8626683579888d1cb4a10aca051870f7d59c55ef647e7aa56b607b02f536",
-      "notes": "새 프로그램 아이콘(돋보기 + Bo) 적용: 창과 작업 표시줄 아이콘이 바뀝니다. 바탕화면 바로가기 아이콘은 새 설치 파일(본체 1.2.0)에서 바뀝니다."
+      "version": "1.6.1",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.6.1.zip",
+      "sha256": "9ad7fbd4738847ecec7fcc912dd00b1a15b7b521dfe48b3daaa7d55143dc63e7",
+      "notes": "사용 가이드 창이 처음 설정·설정 화면 위에서 멈추던 문제 수정: 이제 옮기고 닫을 수 있습니다(닫기 버튼, Esc 키도 가능)."
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "5e0ee22d9032b5db34af4b6791305b5e5b863adcb2bfc6131a2cb7779ee0fcae",
+      "sha256": "3f8257c56a322374d1ca62adc1063ab10fac61e93265628387869ff78969395e",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
