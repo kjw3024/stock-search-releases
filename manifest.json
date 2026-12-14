@@ -6,33 +6,33 @@
   },
   "modules": {
     "ai": {
-      "version": "1.2.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.2.0.zip",
-      "sha256": "b902aa5b32c77c2880da227aedc3ce31a27ed0ee2de72527f1575fecb4983a89",
-      "notes": "재료마다 관련 기사 번호를 함께 골라 원본 기사로 연결"
+      "version": "1.2.1",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.2.1.zip",
+      "sha256": "0e07322961f267c3b07a2ac897122ba62fbeabe1227aa5abbc4de7560ee80f98",
+      "notes": "재료마다 관련 기사를 최대 5개까지 고름"
     },
     "common": {
       "version": "1.0.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.0.0.zip",
-      "sha256": "84a56f562f3787f7dcb52cb1c0d972d3a42a5349d4df95a2adda04703440829b",
+      "sha256": "cda1b07655cabf0c92e7a1f5ac1ae435f2dbb6fe6bcaf082cca0a970dfdc5244",
       "notes": ""
     },
     "kr_data": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.1.0.zip",
-      "sha256": "8f09b9a3a1a9bef6b49b9c15bc2adf85ed0e91cb68f196637cfaa1a5b08a97a3",
+      "sha256": "9a5585461b7ecb35d1199d24c7930127cdd310e78874c21b6eeb2f124d092c00",
       "notes": "뉴스: 종목과 직접 관련된 기사만, 기사 많은 종목도 지난 4주 채우기"
     },
     "ui": {
-      "version": "1.9.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.9.0.zip",
-      "sha256": "113a1eac444c1aed44f7a43fd842390e7942cec6ad01d72b89050a318bc2489a",
-      "notes": "최근 검색을 검색창 드롭다운으로 변경: 빈 검색창을 누르면 최근 검색 목록, 글자를 치면 맞는 것만, ↑↓ Enter, ✕로 하나씩 지우기"
+      "version": "1.10.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.10.0.zip",
+      "sha256": "d67633d021b459285c18e9e7fcfb9abcdb6a3f0d203123124a68133df5b69c44",
+      "notes": "재료 신선도: 기사 N건에 마우스를 1초 올리면 기사 목록 팝업, 누르면 원본 기사 열기"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "b7bbd5e9c6ba0ecda94e12ac0ce7bfff3f09fbaae84c20d89d2d5137a201453b",
+      "sha256": "f6635bd53348a52a69bec03b5bf6c79d43f73444eb975a13f7904a0c8933f400",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
