@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.3.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.3.0.zip",
-      "sha256": "330002b9e0d171056d4888b4ad7b838fbc64dd5bf6b8fbd612cf76c9da95f90c",
+      "sha256": "bec7fd517ca07be912d161d1e251b7a7f09fd19ecfaff77fc68b46fdf0bf3ec5",
       "notes": "재료별 시세 반영 판단(덜 반영/반영 중/이미 반영)과 매수 고려/관망/매수 비추천 판단"
     },
     "common": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.1.0.zip",
-      "sha256": "c0a249c4a28efa100b54047bb5dda14097cb02c58fd6c6a6e90f7f34576b9704",
+      "sha256": "23cdf502c6062f103b46bc54278c4f3c4309186ea5541d4ee06e39b23678a78e",
       "notes": "재료 첫 등장 후 주가 반응 계산"
     },
     "kr_data": {
       "version": "1.2.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.2.0.zip",
-      "sha256": "2d3f38673fdeffe5e450b12ee337463da4a5fd27a7ccc1b556fd445e1896dc62",
+      "sha256": "aeca81dfeca8ec6938146b89ae6e7d16a2a0c14453143584e030520c0c161e65",
       "notes": "수급 현황용 KRX 자료 받기와 250거래일 순위 계산"
     },
     "ui": {
-      "version": "1.12.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.12.0.zip",
-      "sha256": "c3b0cf030c1a733be02303f2af9accd69dec7efc41dcff08752900beb8dcfb3d",
-      "notes": "수급 현황 창(사모·투신·외국인·기관 250거래일 순위), 업데이트 후 바뀐 내용 안내, 가이드 업데이트"
+      "version": "1.12.2",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.12.2.zip",
+      "sha256": "c1a9a3e77b62f0f94aea7199577586722fee24f6a8520fccfda8a4b6cb342cf9",
+      "notes": "휴대폰에서도 수급 현황 보기"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "d5ea3a4fb4ac18f8fc5a97af3dd4f31644c4b13adad203e8287a05e577d41d87",
+      "sha256": "1d5dacf91d7c81622676d25dcb0c81106e842d75cb3f8bb410e96ba1ee12e5b4",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
