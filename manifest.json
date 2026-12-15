@@ -6,33 +6,33 @@
   },
   "modules": {
     "ai": {
-      "version": "1.2.1",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.2.1.zip",
-      "sha256": "0e07322961f267c3b07a2ac897122ba62fbeabe1227aa5abbc4de7560ee80f98",
-      "notes": "재료마다 관련 기사를 최대 5개까지 고름"
+      "version": "1.3.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.3.0.zip",
+      "sha256": "009eb0ce45b3013b0dba15d702ac475b68edacb8b46141c7cbee91bd518f94c1",
+      "notes": "재료별 시세 반영 판단(덜 반영/반영 중/이미 반영)과 매수 고려/관망/매수 비추천 판단"
     },
     "common": {
-      "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.0.0.zip",
-      "sha256": "cda1b07655cabf0c92e7a1f5ac1ae435f2dbb6fe6bcaf082cca0a970dfdc5244",
-      "notes": ""
+      "version": "1.1.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.1.0.zip",
+      "sha256": "85c5d1601ff50d95d5dfa69d18613b30f0ce64e29f2e5fabe7d726221c76145b",
+      "notes": "재료 첫 등장 후 주가 반응 계산"
     },
     "kr_data": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.1.0.zip",
-      "sha256": "9a5585461b7ecb35d1199d24c7930127cdd310e78874c21b6eeb2f124d092c00",
+      "sha256": "0e8273063a8f39d4a51edd489bc4c36fa56460afa2701ee5220aef6d65c29d6f",
       "notes": "뉴스: 종목과 직접 관련된 기사만, 기사 많은 종목도 지난 4주 채우기"
     },
     "ui": {
-      "version": "1.10.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.10.0.zip",
-      "sha256": "d67633d021b459285c18e9e7fcfb9abcdb6a3f0d203123124a68133df5b69c44",
-      "notes": "재료 신선도: 기사 N건에 마우스를 1초 올리면 기사 목록 팝업, 누르면 원본 기사 열기"
+      "version": "1.11.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.11.0.zip",
+      "sha256": "91c400c98132d2b6cccab256ca41c9e2568b09b03b25d6871f964d66ace009fb",
+      "notes": "AI 판단 맨 위 매수 고려/관망/매수 비추천 + ? 판단 방법, 재료별 시세 반영(덜 반영/반영 중/이미 반영)과 첫 등장 후 주가 반응, 점수표에 재료 시세 반영도"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "f6635bd53348a52a69bec03b5bf6c79d43f73444eb975a13f7904a0c8933f400",
+      "sha256": "221c200383ed12da47d0264ede8d7ca972cbc180657a3420a6c3e9287ee897f4",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
