@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.3.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.3.0.zip",
-      "sha256": "009eb0ce45b3013b0dba15d702ac475b68edacb8b46141c7cbee91bd518f94c1",
+      "sha256": "7c07c67e04bdb70c4af3732e86e2b561389437d0453a0428600917bdeca36a8a",
       "notes": "재료별 시세 반영 판단(덜 반영/반영 중/이미 반영)과 매수 고려/관망/매수 비추천 판단"
     },
     "common": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.1.0.zip",
-      "sha256": "85c5d1601ff50d95d5dfa69d18613b30f0ce64e29f2e5fabe7d726221c76145b",
+      "sha256": "fddb97225fa8fe447c23e9f05d5cb85209471ebeaf6546f5c770b6945ec2fbce",
       "notes": "재료 첫 등장 후 주가 반응 계산"
     },
     "kr_data": {
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.1.0.zip",
-      "sha256": "0e8273063a8f39d4a51edd489bc4c36fa56460afa2701ee5220aef6d65c29d6f",
+      "sha256": "ebd1c090faf8812f1443ec7650f318646cb89f91ad26429d87b20d245abde541",
       "notes": "뉴스: 종목과 직접 관련된 기사만, 기사 많은 종목도 지난 4주 채우기"
     },
     "ui": {
-      "version": "1.11.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.11.0.zip",
-      "sha256": "91c400c98132d2b6cccab256ca41c9e2568b09b03b25d6871f964d66ace009fb",
-      "notes": "AI 판단 맨 위 매수 고려/관망/매수 비추천 + ? 판단 방법, 재료별 시세 반영(덜 반영/반영 중/이미 반영)과 첫 등장 후 주가 반응, 점수표에 재료 시세 반영도"
+      "version": "1.11.1",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.11.1.zip",
+      "sha256": "6f24c361a87df9f7ba66eb0366753a247a78c993405a49854e779879074284da",
+      "notes": "매수 판단의 ? 판단 방법 글씨와 아래 안내 글씨 키움"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "221c200383ed12da47d0264ede8d7ca972cbc180657a3420a6c3e9287ee897f4",
+      "sha256": "5d31aef81f3a16539833e5d5b156bdbe5e457adb9820b23a0a94d846ea852a8b",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
