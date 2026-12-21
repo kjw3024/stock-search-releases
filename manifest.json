@@ -6,33 +6,33 @@
   },
   "modules": {
     "ai": {
-      "version": "1.3.1",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.3.1.zip",
-      "sha256": "640e9919756b3ae3570ea473afbed4c629eaf80022097d3f07b84872999f8d82",
-      "notes": "판단 이름 매수 추천/관망/매수 비추천"
+      "version": "1.3.2",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.3.2.zip",
+      "sha256": "0754083537a8cdf2f6753058713b8f2689fc3bc38e6a670969c6657ceb47624a",
+      "notes": "재료 관련 기사를 빠짐없이 고르게"
     },
     "common": {
-      "version": "1.1.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.1.0.zip",
-      "sha256": "343dcb1cd3975c757fe4bfc86f7de6125a021bd703539c89df2a88c7d575b110",
-      "notes": "재료 첫 등장 후 주가 반응 계산"
+      "version": "1.1.1",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.1.1.zip",
+      "sha256": "f8ac2ef180e763ecc8210e414a4ee48b5c23301bd5c66d6802aa27cf7b5be253",
+      "notes": "같은 내용 기사 묶기 개선 (종목 이름만 같은 기사는 따로)"
     },
     "kr_data": {
       "version": "1.2.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.2.0.zip",
-      "sha256": "ae23b31ab24076e95de96207d688549b1d76a80fbf5ed01dcf6b250e4649f259",
+      "sha256": "bf3c3ff0702c2e33dc5dd3e53e84d30fd121cd0a103c8a1ec5517c32714f5dfa",
       "notes": "수급 현황용 KRX 자료 받기와 250거래일 순위 계산"
     },
     "ui": {
-      "version": "1.12.3",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.12.3.zip",
-      "sha256": "382d3b52132a23e755ed0cba59ab8ecf914ef662bbffc05f45d4836a38e65bd0",
-      "notes": "AI 판단 이름 매수 추천으로, 글자색 빨강/회색/파랑"
+      "version": "1.12.4",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.12.4.zip",
+      "sha256": "5a425f005903b97e74d24311ea76fd83d9c00fa221df17d84bce7dc665cb6cde",
+      "notes": "재료 기사 팝업: 기사 수 맞춤, 전부 보기 + 스크롤"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "e224c430fef93ba86b6e24bdd2299103300f4d18ece447101eaf8427f3ecca4d",
+      "sha256": "e7e0d080594f328e6d238d9128411c2cef9b4ea9622bbf10fbfa1a5eb7fec25f",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
