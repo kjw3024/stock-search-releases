@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.4.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.4.0.zip",
-      "sha256": "b22f12e7ad167762151b65d0aa88abde8409b8473da585d8367bc6b03c80d72d",
+      "sha256": "abd2457fba33bfc09a736e6418892151ea95e89c6c67311f3fe80d915c061b6c",
       "notes": "AI 판단 체크리스트 (반영 정도·지속성·후속 일정·숨은 악재) 추가"
     },
     "common": {
       "version": "1.2.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.2.0.zip",
-      "sha256": "8a401b88500637ca839455801537db3123126227deecad618d07228f1749d47a",
+      "sha256": "b989b0ff758d0840ef5ee498b924e8f91be267dc82d0b2f48e1482b490a61661",
       "notes": "판정 점수 새 방식 (기대감·불확실성·AI 판단, 통합 v1)"
     },
     "kr_data": {
-      "version": "1.3.1",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.3.1.zip",
-      "sha256": "7e1f98b7e6c810ae54cf12861e4925d8504ccc175281ac1e9f8db1a576bad5c7",
-      "notes": "지수 종가 1년 넘게 받기 (성적표용)"
+      "version": "1.3.2",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.3.2.zip",
+      "sha256": "53ebda64397fa82a5bf19ef2ff0821eaf58c7e7cdb0f99c251d5f487cd423ec0",
+      "notes": "KRX 로그인 폐지(12/25) 대응: 계정 없이 수급 받기"
     },
     "ui": {
-      "version": "1.17.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.17.0.zip",
-      "sha256": "14d57eefe4cecc2b898c7ae13d4dfae103e75eda6200356a952880391dd14c79",
-      "notes": "하루 보고서: 다운로드 폴더에 날짜별 오류 확인 파일 (10분마다·끌 때·비정상 종료 다음 켤 때)"
+      "version": "1.17.1",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.17.1.zip",
+      "sha256": "3ea56bcb1635d25858a2eb3f11cde73387270400d51492a595fa6f41850bbebe",
+      "notes": "KRX 로그인 폐지 대응 (계정 없이 수급 받기) · 하루 보고서"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "7d9d9e479b3d7e70599782411e7c041f7b6199d5615da829cde60000c9e833c3",
+      "sha256": "5219f238d5871e6d3b6b01398850cbb8440ae8efc212e11e116150fc3b050ee2",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
