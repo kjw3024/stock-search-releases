@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.4.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.4.0.zip",
-      "sha256": "37350d4207e1d260b3403572cd427baf62e7bff8b6de74c24e5f70509bbab624",
+      "sha256": "a85a84acf6b17cde713a9e651fef45391c32b8e4309b6de2da9c44c3b8d2958c",
       "notes": "AI 판단 체크리스트 (반영 정도·지속성·후속 일정·숨은 악재) 추가"
     },
     "common": {
       "version": "1.2.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.2.0.zip",
-      "sha256": "279a23d3cc9acf6c3454510616e9104a4911f35eba4fc546d1b62e39360d34ce",
+      "sha256": "cf74ab9361bba4c16a1caf15cc87a13166cfc8dac2a8744f39ca82ca7ea55c53",
       "notes": "판정 점수 새 방식 (기대감·불확실성·AI 판단, 통합 v1)"
     },
     "kr_data": {
       "version": "1.3.2",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.3.2.zip",
-      "sha256": "29d70b9fc3602e938e1888756bb1b31e603cc7f6c9dc00384bbab33df9d24cac",
+      "sha256": "4b30234698b873b3918d79ea13340d81d88e6d1e1e4c1fd3ff4a2582c7c7b91c",
       "notes": "KRX 로그인 폐지(12/25) 대응: 계정 없이 수급 받기"
     },
     "ui": {
-      "version": "1.17.5",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.17.5.zip",
-      "sha256": "532cab1c376be04056072fc9554fa31e85417549d5a12a794fc7c10e06b6d938",
-      "notes": "오늘 기간 · 매수 추천 창 정리 · 추천일 종가 8시 가격"
+      "version": "1.17.6",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.17.6.zip",
+      "sha256": "00719c8bcb878df2b25cde9ddcd7772bfbd1a53c2268c89b40271d3a0202e88b",
+      "notes": "자동 켜기·끄기 기본값 켜짐"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "4d07d208a4b523e8db0bb4ef36dd806df7f1d1487b5223ec804adc53c380adda",
+      "sha256": "856c5b6f3a8139455793ec036ae359f82ba38f558f12826306040ce4ab9d0b61",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
