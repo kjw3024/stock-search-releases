@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.4.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.4.0.zip",
-      "sha256": "af1b54827aedaabf8c585962bef24a5177714a0bf22da7020caf832435b6d288",
+      "sha256": "3b2ffc8ecd33fb441219e16882e9051003903ebdf292de28eceece38a75afdd2",
       "notes": "AI 판단 체크리스트 (반영 정도·지속성·후속 일정·숨은 악재) 추가"
     },
     "common": {
       "version": "1.2.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.2.0.zip",
-      "sha256": "06b99a9522646c1d95d166fe380348e7a22a897ab57e72873ca9792f255fbd85",
+      "sha256": "1d05c3eba56717e9d57f5d1139d7cd738912efaeefd16e6c8fc2058ade9e0f73",
       "notes": "판정 점수 새 방식 (기대감·불확실성·AI 판단, 통합 v1)"
     },
     "kr_data": {
       "version": "1.3.2",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.3.2.zip",
-      "sha256": "945be5270112dfcf1c7978ec7f1673ba55385bb6b8b10807c3de7b091a03cc22",
+      "sha256": "9543dc9358c432f261d7dcea3785bd3c025a9120d5d7a4908244da8c65d2523e",
       "notes": "KRX 로그인 폐지(12/25) 대응: 계정 없이 수급 받기"
     },
     "ui": {
-      "version": "1.17.3",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.17.3.zip",
-      "sha256": "d786e23716f8673204eab212649bd13708b19e38b59f8297d156ea3587337100",
-      "notes": "매수 추천 탭 점수 구간 85+/70~84/65~69"
+      "version": "1.17.4",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.17.4.zip",
+      "sha256": "2f51e14ec8a7520bc0973b95987ee52773b1652784c995f023dd5b09c1244309",
+      "notes": "기간 모두 거래일 · 매수 추천 20거래일 표시"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "be98ff37f49f59949934d6fc53e0c946d16fc46ff50afedd16a38787cd73faa8",
+      "sha256": "c748ab11c7b15ad270da5875a7b597db6c226da423db6401737cc4bc4b2ffc46",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
