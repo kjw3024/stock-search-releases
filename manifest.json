@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.4.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.4.0.zip",
-      "sha256": "f9bd3b360e547799afeac10c82496e9ce5e89c05a421dc7acea7b1fe3da73e11",
+      "sha256": "b22f12e7ad167762151b65d0aa88abde8409b8473da585d8367bc6b03c80d72d",
       "notes": "AI 판단 체크리스트 (반영 정도·지속성·후속 일정·숨은 악재) 추가"
     },
     "common": {
       "version": "1.2.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.2.0.zip",
-      "sha256": "59807a8d8a178a39c567feca65bf9b0b6285135d511dfbf55509aa5fc43a3a73",
+      "sha256": "8a401b88500637ca839455801537db3123126227deecad618d07228f1749d47a",
       "notes": "판정 점수 새 방식 (기대감·불확실성·AI 판단, 통합 v1)"
     },
     "kr_data": {
       "version": "1.3.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.3.1.zip",
-      "sha256": "ddea4fe5b340e6d2c31643a41ab6e6c929604402a8ea9b317155853e1c0c157f",
+      "sha256": "7e1f98b7e6c810ae54cf12861e4925d8504ccc175281ac1e9f8db1a576bad5c7",
       "notes": "지수 종가 1년 넘게 받기 (성적표용)"
     },
     "ui": {
-      "version": "1.16.2",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.16.2.zip",
-      "sha256": "013e72ddd189addc2f1c0bada078b756fe293f34d01c3babdee43c5abd98da33",
-      "notes": "맨 윗줄 두 줄 배치 · 전수조사 수정 (추적 그만하기·엑셀·추천일 종가·글자 150%)"
+      "version": "1.17.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.17.0.zip",
+      "sha256": "14d57eefe4cecc2b898c7ae13d4dfae103e75eda6200356a952880391dd14c79",
+      "notes": "하루 보고서: 다운로드 폴더에 날짜별 오류 확인 파일 (10분마다·끌 때·비정상 종료 다음 켤 때)"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "8c1dc5080e733a5d6d042bbd313641a9c6a5e08daf2419422bf9cbbef4ab46ff",
+      "sha256": "7d9d9e479b3d7e70599782411e7c041f7b6199d5615da829cde60000c9e833c3",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
