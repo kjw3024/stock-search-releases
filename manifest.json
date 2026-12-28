@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.4.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.4.0.zip",
-      "sha256": "a009e9a7fa1b23861e6c6fa89e3ace8e27de134051bf0e5c0303c5c22b03ff79",
+      "sha256": "ba6be69e4cfb12c060ddb05a3a3d2c4be918e86f27d235b5e5014c7b426e380f",
       "notes": "AI 판단 체크리스트 (반영 정도·지속성·후속 일정·숨은 악재) 추가"
     },
     "common": {
       "version": "1.2.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.2.0.zip",
-      "sha256": "9186abfab910f5db2c38b9efca49a8bf45d47d00e6fe7282787c0ae9b6c1ae12",
+      "sha256": "75a8eb80c072ee7d440a3f1d270a292be81ce91911a798e9181f755ab17ed27e",
       "notes": "판정 점수 새 방식 (기대감·불확실성·AI 판단, 통합 v1)"
     },
     "kr_data": {
       "version": "1.3.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.3.1.zip",
-      "sha256": "8591ec1bb5a83424f9f5f51f8c318b14dff2729f78fec6753fd1b99023170ef6",
+      "sha256": "4e3d1473c7c9f51539395e8ed8921edb31ed664a6c27897d63fd85df1641441c",
       "notes": "지수 종가 1년 넘게 받기 (성적표용)"
     },
     "ui": {
-      "version": "1.15.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.15.0.zip",
-      "sha256": "bf6f5ccd99d6f60301e6300ac7ef15b871db1bf211ebbbd707a05cd936c3d0f0",
-      "notes": "🔥 매수 추천 종목 · ☆ 추적 시작 버튼 · 📊 점수 성적표"
+      "version": "1.16.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.16.0.zip",
+      "sha256": "1fa9e9f7dde4168330317bdc5a1527e9367c2943015584595b50c4b07d0fdea4",
+      "notes": "점수 성적표 🔥 매수 추천 탭 · 기간별 결과 · 🔥 매수 추천 종목"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "632b7dedf72568d44c64de371c67b6c2e06de37768af6e7e893303b22bf774d4",
+      "sha256": "b53c484af410b7afcc9b9fddf4672ef4e25edf6057ce7671b4d4a2d6f7486630",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
