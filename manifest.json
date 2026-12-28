@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.4.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.4.0.zip",
-      "sha256": "ba6be69e4cfb12c060ddb05a3a3d2c4be918e86f27d235b5e5014c7b426e380f",
+      "sha256": "4e2d799da528ad807b02500b3fefb1e7d6d1aaa1fc41e5ca7c46e812b7f233ba",
       "notes": "AI 판단 체크리스트 (반영 정도·지속성·후속 일정·숨은 악재) 추가"
     },
     "common": {
       "version": "1.2.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.2.0.zip",
-      "sha256": "75a8eb80c072ee7d440a3f1d270a292be81ce91911a798e9181f755ab17ed27e",
+      "sha256": "15c6d8e45da59515c29bdfc9f606466c3d70c2661d121d0fe25b5aae64756d98",
       "notes": "판정 점수 새 방식 (기대감·불확실성·AI 판단, 통합 v1)"
     },
     "kr_data": {
       "version": "1.3.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.3.1.zip",
-      "sha256": "4e3d1473c7c9f51539395e8ed8921edb31ed664a6c27897d63fd85df1641441c",
+      "sha256": "9745f37eae9d067e16da91078cd11c64ddd34e39acb4a132eeffc73d28cb288d",
       "notes": "지수 종가 1년 넘게 받기 (성적표용)"
     },
     "ui": {
-      "version": "1.16.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.16.0.zip",
-      "sha256": "1fa9e9f7dde4168330317bdc5a1527e9367c2943015584595b50c4b07d0fdea4",
+      "version": "1.16.1",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.16.1.zip",
+      "sha256": "6db1a29a4fb80c41472755046c10ebf18e015446271c1ab0ac6eaf5e67b4937e",
       "notes": "점수 성적표 🔥 매수 추천 탭 · 기간별 결과 · 🔥 매수 추천 종목"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "b53c484af410b7afcc9b9fddf4672ef4e25edf6057ce7671b4d4a2d6f7486630",
+      "sha256": "942686cbe1f7ed3aa048a627fb2e1e39cdfa1f7e8c603a2d271ef362289fe53e",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
