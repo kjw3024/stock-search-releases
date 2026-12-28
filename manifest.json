@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.4.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.4.0.zip",
-      "sha256": "9ec6e05f03dee5993524f5f43ba6eb730beaa697e3c9820dee41ae4a4695371b",
+      "sha256": "a9d35294eb0fbc775aaffdb2eaabc305e657530ee8b6fa95994f4b64c4744b04",
       "notes": "AI 판단 체크리스트 (반영 정도·지속성·후속 일정·숨은 악재) 추가"
     },
     "common": {
       "version": "1.2.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.2.0.zip",
-      "sha256": "11e7e3b22b5489db63ab1a9db512ba403702119a111e14a1466fd937a5049b22",
+      "sha256": "9bdbfa45a9169956871896f577c98c642eb4671e1fc5888dac07e5302f59ada7",
       "notes": "판정 점수 새 방식 (기대감·불확실성·AI 판단, 통합 v1)"
     },
     "kr_data": {
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.3.0.zip",
-      "sha256": "6972138be07f8d058703df2ad4979c1deee89d27a7f4512875fa3473b8d7523f",
-      "notes": "지수 종가, 추정 EPS 받기 · 수급 자동 받기 저녁 7시 5분으로"
+      "version": "1.3.1",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.3.1.zip",
+      "sha256": "e4913d361c0cc9baed264356470c5e5c3d11e91b46c95d5c36ed0238a4802d8a",
+      "notes": "지수 종가 1년 넘게 받기 (성적표용)"
     },
     "ui": {
-      "version": "1.13.0",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.13.0.zip",
-      "sha256": "0d2e31170149a80b744088240cea502598802e4726bd9d5f0930c4bbd790009e",
-      "notes": "새 판정 점수 화면 · 분석 기록 · AI 사용량 창 · 자동 켜기·끄기"
+      "version": "1.14.0",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.14.0.zip",
+      "sha256": "0f061b91a1fee45ec964eb7edf79b206d45c1cd58398d3318bd6564da8c16d14",
+      "notes": "📊 점수 성적표 · 수급 상위 자동 분석 · 5일·10일·1달 결과"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "eb695e96931b95927725349c01c4f3d5c63787829f7efc8e0191579f985ba95c",
+      "sha256": "4c7eb1873985d3f3c52737a32758d2fb2a62dec4189606f925ce77d7004c01c9",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
