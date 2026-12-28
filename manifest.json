@@ -8,31 +8,31 @@
     "ai": {
       "version": "1.4.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ai-1.4.0.zip",
-      "sha256": "abd2457fba33bfc09a736e6418892151ea95e89c6c67311f3fe80d915c061b6c",
+      "sha256": "0a9a6ca772ba22e0dbf345c1b23b74d43f0b643b0c91bb98ff602bb00f34aa90",
       "notes": "AI 판단 체크리스트 (반영 정도·지속성·후속 일정·숨은 악재) 추가"
     },
     "common": {
       "version": "1.2.0",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/common-1.2.0.zip",
-      "sha256": "b989b0ff758d0840ef5ee498b924e8f91be267dc82d0b2f48e1482b490a61661",
+      "sha256": "403e607301761d1394106d7516aff8e7e39a912a7b9c505b67fc6acf5d79c456",
       "notes": "판정 점수 새 방식 (기대감·불확실성·AI 판단, 통합 v1)"
     },
     "kr_data": {
       "version": "1.3.2",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/kr_data-1.3.2.zip",
-      "sha256": "53ebda64397fa82a5bf19ef2ff0821eaf58c7e7cdb0f99c251d5f487cd423ec0",
+      "sha256": "8c4afa5353d53c8881638ddf542cdde5447fdd06f2c3c96f335a8e0b4e80913f",
       "notes": "KRX 로그인 폐지(12/25) 대응: 계정 없이 수급 받기"
     },
     "ui": {
-      "version": "1.17.1",
-      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.17.1.zip",
-      "sha256": "3ea56bcb1635d25858a2eb3f11cde73387270400d51492a595fa6f41850bbebe",
-      "notes": "KRX 로그인 폐지 대응 (계정 없이 수급 받기) · 하루 보고서"
+      "version": "1.17.2",
+      "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/ui-1.17.2.zip",
+      "sha256": "85f4fbd601778ab36d10e0c016ca1aafe04f2bef214566a90b3aca28a7dbd246",
+      "notes": "점수 구간을 판정 기준과 같게 (65+/45~64/44-)"
     },
     "us_data": {
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/kjw3024/stock-search-releases/main/updates/us_data-1.0.1.zip",
-      "sha256": "5219f238d5871e6d3b6b01398850cbb8440ae8efc212e11e116150fc3b050ee2",
+      "sha256": "7d861a8578982198d37f07948c1c8e218356a9f195459e1380109c93cefc4d01",
       "notes": "매출 항목 이름 보완, 미국 상장 종목만 검색"
     }
   }
